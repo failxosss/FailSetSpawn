@@ -1,0 +1,17 @@
+name: FailSetSpawn
+version: 1.0.0
+main: cz.failxos.failsetspawn.FailSetSpawn
+api-version: '1.21'
+softdepend: [Essentials, EssentialsSpawn]
+commands:
+  setspawn:
+    description: Nastaví spawn na aktuální pozici.
+    usage: /setspawn
+    permission: failsetspawn.setspawn
+  spawn:
+    description: Teleportuje hráče na spawn.
+    usage: /spawn
+permissions:
+  failsetspawn.setspawn:
+    description: Dovolí nastavit spawn.
+    default: op

@@ -1,0 +1,3 @@
+# false = záchrana pod Y = 0 pouze ve světě spawnu.
+# true = záchrana ve všech světech.
+void-rescue-all-worlds: false
